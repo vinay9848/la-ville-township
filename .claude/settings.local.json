@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-ChildItem ''E:\\\\Code\\\\Trano\\\\Design\\\\21st Castle\\\\21LVT\\\\Images\\\\New Files''\")",
+      "Bash(powershell -Command:*)"
+    ]
+  }
+}
